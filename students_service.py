@@ -13,8 +13,8 @@ def homepage():
     return {"message": "Welcome to the Students Service API!"}
 
 @app.get("/all_students")
-def list_of_all_students(student_id: Annotated[int, Query(title="student_id",description="enter the student id")]=1):
-    return lst
+def list_of_all_students(student_id: Annotated[int, Query(title="any_student_id",description="enter the student id")]=1):
+    return lst #returns all the students in the list
 
 @app.get("/students/{student_id}")
 def student_by_id(student_id: int):
